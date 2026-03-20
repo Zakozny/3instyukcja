@@ -1,0 +1,17 @@
+Nazwa pliku HTML 
+matł_z2.ktml                            
+ 
+wstaw do pliku 
+<title>Matłach Z2_html</title> 
+ 
+wstaw do pliku na sam koniec pliku komentarz 
+<!--  Matłach Z2_html  -->
+<h1>Temat: Definicja CSS oraz wytłumaczenie skrótu (po angielsku). 
+Wygląd identyczny. Czyli nagłówek wykonany stylem nagłówka. Poniżej opis teoretyczny 
+(czcionka i wielkością jak w instrukcji). 
+uwaga: Do tego zadania nie wykonujemy linku do Kodu zadania w szkielecie</h1>
+<textarea colspan="10"; rowspan="10";bolder>
+CSS- Kaskadowe Arkusze Stylów(z ang.Cascading Style Sheets) jest to specjalny język 
+stworzony w celu elastycznego zarządzania sposobem formatowania (wyglądem) elementów 
+znajdujących się na stronach WWW.  
+</textarea>
